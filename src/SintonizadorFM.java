@@ -36,5 +36,11 @@ public class SintonizadorFM {
     }else{ frecuencia = frecuencia - 0.5;}
     return(frecuencia);
     }
+    
+void display(){
+        System.out.println(" SINTONIZANDO LA FRECUENCIA "+ frecuencia +" MHz");
+    }
+
+}
 
 
